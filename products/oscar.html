@@ -104,13 +104,23 @@ section.section{padding:clamp(78px,9vw,125px) clamp(22px,5vw,76px)}.section-intr
 .product-breadcrumb{color:inherit;text-underline-offset:4px}.product-breadcrumb:hover{color:var(--cream)}
 @media(max-width:760px){.nav{gap:12px}.footer{align-items:flex-start}}
 </style>
+<style>
+/* Explicit home navigation, including standalone web-app windows. */
+header .nav a.vv-home-link{display:inline-flex!important;align-items:center;gap:5px;white-space:nowrap;min-height:44px;text-decoration:none}
+header .nav .vv-home-link svg{flex:none}
+@media(max-width:560px){
+header.topbar,header.header{height:auto;min-height:74px;flex-wrap:wrap;gap:4px 12px;padding-block:10px}
+header .nav{width:100%;flex-wrap:wrap;justify-content:space-between;gap:4px 10px}
+header .nav a.vv-home-link{font-size:12px;padding-inline:0}
+}
+</style>
 </head>
 <body>
 <div class="hero-area" id="top">
 <div class="wrap">
 <header class="header">
  <a class="brand" href="../index.html" aria-label="Веди Вайб — на главную"><strong>Веди Вайб</strong><svg viewBox="0 0 110 110" aria-hidden="true"><path d="M55 52 C50 45 41 48 40 55 C38 64 48 71 59 67 C73 62 76 46 67 34 C56 19 35 21 23 34 C9 50 14 75 32 86 C54 100 80 87 90 66" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg><span class="brand-divider"></span><span class="brand-product">Оскар 0.2</span></a>
- <nav class="nav" aria-label="Навигация по сайту"><a href="../products.html">Продукты</a><a href="#abilities">Возможности</a><a href="#implementation">Освоение</a><a href="#faq">Вопросы</a><a href="#contact" class="nav-last">Связаться</a></nav>
+ <nav class="nav" aria-label="Навигация по сайту"><a class="vv-home-link" href="https://vedivibe.ru/" aria-label="На главную страницу"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>На главную</a><a href="../products.html">Продукты</a><a href="#abilities">Возможности</a><a href="#implementation">Освоение</a><a href="#faq">Вопросы</a><a href="#contact" class="nav-last">Связаться</a></nav>
 </header>
 <main>
 <section class="hero" aria-label="Оскар 0.2">
