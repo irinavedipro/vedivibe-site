@@ -258,6 +258,16 @@
 .hero{min-height:0}.vv-lab-status{padding:clamp(50px,7vw,100px) clamp(25px,5vw,76px);background:#f2eee7;color:#302629}.vv-lab-status .eyebrow,.vv-lab-status a{color:#9c5348}.vv-lab-status h2{font:400 clamp(38px,5vw,70px)/1.05 Georgia,serif;letter-spacing:-.05em;margin:18px 0}.vv-lab-status p{line-height:1.6}.vv-lab-status a{display:inline-block;margin-top:22px;font-size:14px}
 </style>
 <link rel="canonical" href="https://vedivibe.ru/products/art-of-seeing.html">
+<style>
+/* Explicit home navigation, including standalone web-app windows. */
+header .nav a.vv-home-link{display:inline-flex!important;align-items:center;gap:5px;white-space:nowrap;min-height:44px;text-decoration:none}
+header .nav .vv-home-link svg{flex:none}
+@media(max-width:560px){
+header.topbar,header.header{height:auto;min-height:74px;flex-wrap:wrap;gap:4px 12px;padding-block:10px}
+header .nav{width:100%;flex-wrap:wrap;justify-content:space-between;gap:4px 10px}
+header .nav a.vv-home-link{font-size:12px;padding-inline:0}
+}
+</style>
 </head>
 <body>
 <div class="shell">
@@ -267,7 +277,7 @@
 <span class="brand-name">Веди Вайб</span>
 <svg aria-hidden="true" class="brand-symbol" viewbox="0 0 110 110"><path d="M55 52 C50 45 41 48 40 55 C38 64 48 71 59 67 C73 62 76 46 67 34 C56 19 35 21 23 34 C9 50 14 75 32 86 C54 100 80 87 90 66" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"></path></svg>
 </a>
-<nav aria-label="Главная навигация" class="nav"><a href="https://vedivibe.ru/">Главная</a><a class="current" href="../products.html">Продукты</a><a class="nav-contact" href="https://t.me/vedi_irina" rel="noopener noreferrer" target="_blank">Связаться</a></nav>
+<nav aria-label="Главная навигация" class="nav"><a class="vv-home-link" href="https://vedivibe.ru/" aria-label="На главную страницу"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>На главную</a><a class="current" href="../products.html">Продукты</a><a class="nav-contact" href="https://t.me/vedi_irina" rel="noopener noreferrer" target="_blank">Связаться</a></nav>
 </header>
 <main><section class="hero" id="top" aria-labelledby="page-title"><div class="hero-layout"><div><p class="hero-kicker eyebrow">Открытая исследовательская лаборатория</p><h1 id="page-title"><span>Искусство</span><span><em>видеть.</em></span></h1><p class="hero-lead">Эстетический интеллект. Вкус. Красота.</p><p class="hero-desc">Здесь я делюсь своими исследованиями, наблюдениями, открытиями и экспериментами.</p></div></div></section><section class="vv-lab-status" aria-labelledby="publications-title"><p class="eyebrow">Исследования и переводы</p><h2 id="publications-title">Публикации.</h2><p>Первые материалы готовятся к публикации.</p><a href="../index.html">Вернуться на главную</a></section></main>
 <footer class="footer"><a class="brand" href="https://vedivibe.ru/" aria-label="Веди Вайб — на главную страницу"><span class="brand-name">Веди Вайб</span><svg aria-hidden="true" class="brand-symbol" viewbox="0 0 110 110"><path d="M55 52 C50 45 41 48 40 55 C38 64 48 71 59 67 C73 62 76 46 67 34 C56 19 35 21 23 34 C9 50 14 75 32 86 C54 100 80 87 90 66" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"></path></svg></a><div class="footer-links"><a href="../products.html">Продукты</a><a href="https://vedivibe.ru/">Главная</a><a href="https://t.me/vedi_irina" rel="noopener noreferrer" target="_blank">Связаться</a></div></footer>
