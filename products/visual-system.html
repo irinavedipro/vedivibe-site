@@ -256,11 +256,45 @@
 }
 </style>
 <link rel="canonical" href="https://vedivibe.ru/products/visual-system.html">
+<style>
+/* Explicit home navigation, including standalone web-app windows. */
+header .nav a.vv-home-link{display:inline-flex!important;align-items:center;gap:5px;white-space:nowrap;min-height:44px;text-decoration:none}
+header .nav .vv-home-link svg{flex:none}
+@media(max-width:560px){
+header.topbar,header.header{height:auto;min-height:74px;flex-wrap:wrap;gap:4px 12px;padding-block:10px}
+header .nav{width:100%;flex-wrap:wrap;justify-content:space-between;gap:4px 10px}
+header .nav a.vv-home-link{font-size:12px;padding-inline:0}
+}
+/* Dark editorial palette; the original artwork retains its light presentation surface. */
+body{background:var(--wine);color:var(--cream)}
+.topbar{background:var(--wine);border-bottom-color:#695657}
+.topbar .brand{color:var(--cream)}.topbar .spiral-icon{color:#e2a08f}
+.topbar .nav a{color:#e6d9d2}.topbar .nav a:hover,.topbar .nav a[aria-current=page]{color:#e2a08f;border-bottom-color:#e2a08f}
+.hero{background:var(--wine);color:var(--cream)}
+.hero::before{opacity:.42;background:radial-gradient(ellipse at 100% 0%,rgba(216,121,103,.20),transparent 65%)}
+.hero .eyebrow,h1 em{color:#e2a08f}
+.hero-aside .thesis{color:var(--cream)}.hero-aside .desc{color:#d9cac1}
+.topline{border-top-color:#695657;color:#d9cac1}.topline span+span{color:#d9cac1}
+.scene{background:#302629;color:var(--cream);border-color:#695657}
+.scene::before{opacity:0}
+.scene-title h2 em{color:#e2a08f}.scene-title p{color:#d9cac1}
+.flow{background:#f4ede4;color:var(--ink);padding:clamp(14px,2vw,28px);border:1px solid #d9c9bd;border-radius:4px;isolation:isolate}
+.benefits{border-top-color:#695657}.benefit{border-bottom-color:#695657}
+.benefit-mark{border-color:#a87d70;color:#e2a08f}
+.benefit-mark svg{width:17px;height:17px;display:block}
+.benefit span{color:#e6d9d2}
+.results{background:var(--wine);color:var(--cream)}
+.section-title .intro,.result p{color:#d9cac1}
+.result-grid,.result,.result+.result{border-color:#695657}
+.result .n{color:#e2a08f}.small-rule{background:#d87967}
+@media(max-width:740px){.flow{padding:14px 12px}.hero-aside{border-left-color:#d87967}}
+
+</style>
 </head>
 <body>
 <header class="topbar shell">
 <a aria-label="Веди Вайб — главная" class="brand" href="https://vedivibe.ru/"><span>Веди Вайб</span><svg aria-hidden="true" class="spiral-icon" viewbox="0 0 110 110"><path d="M55 52 C50 45 41 48 40 55 C38 64 48 71 59 67 C73 62 76 46 67 34 C56 19 35 21 23 34 C9 50 14 75 32 86 C54 100 80 87 90 66" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.8"></path></svg></a>
-<nav aria-label="Навигация" class="nav"><a href="https://vedivibe.ru/">Главная</a><a aria-current="page" href="../products.html">Продукты</a><a href="#contact">Связаться</a></nav>
+<nav aria-label="Навигация" class="nav"><a class="vv-home-link" href="https://vedivibe.ru/" aria-label="На главную страницу"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>На главную</a><a aria-current="page" href="../products.html">Продукты</a><a href="#contact">Связаться</a></nav>
 </header>
 <main>
 <section aria-labelledby="main-title" class="hero"><div class="shell hero-body"><div class="hero-grid"><div><div class="eyebrow">Веди Вайб · Авторская работа</div><h1 id="main-title">Концепция и <em>упаковка бренда.</em></h1></div><div class="hero-aside"><p class="thesis">Вдохнуть жизнь в проект.</p><p class="desc">Чтобы вас узнавали по стилю и смыслу — в презентации, статье, на сайте и в каждом новом продукте.</p></div></div><div class="topline"><span>Одна основа для дальнейшего развития</span><span>Концепция · Брендборд · Прототип</span></div></div></section>
@@ -292,7 +326,7 @@
 <div class="vb-card vb-c"><span class="format-kicker">ВЕДИ ВАЙБ / 03</span><strong>Своя<br/>форма.</strong><span aria-hidden="true" class="vb-symbol">◎</span></div>
 </div>
 </div></div><div class="output-label"><span class="output-index">04</span><strong>Публикации<br/>и контент</strong></div></li></ul></div>
-</div><div class="benefits"><div class="benefit"><div aria-hidden="true" class="benefit-mark">◎</div><span>Узнаваемый<br/>проект</span></div><div class="benefit"><div aria-hidden="true" class="benefit-mark">≋</div><span>Единый стиль<br/>и контент</span></div><div class="benefit"><div aria-hidden="true" class="benefit-mark">↗</div><span>Новые проекты —<br/>в вашем стиле</span></div></div></div></section>
+</div><div class="benefits"><div class="benefit"><div aria-hidden="true" class="benefit-mark">◎</div><span>Узнаваемый<br/>проект</span></div><div class="benefit"><div aria-hidden="true" class="benefit-mark">≋</div><span>Единый стиль<br/>и контент</span></div><div class="benefit"><div aria-hidden="true" class="benefit-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M5 19 19 5M8 5h11v11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span>Новые проекты —<br/>в вашем стиле</span></div></div></div></section>
 <section aria-labelledby="results-title" class="results"><div class="results-body"><div class="section-title"><h2 id="results-title">Что входит <br/>в работу.</h2><p class="intro">Три взаимосвязанных результата. Вместе они создают основу, которую можно использовать и развивать дальше.</p></div><div class="result-grid">
 <article class="result"><div class="n">01 / Содержание</div><h3>Концепция</h3><p>Замысел, аудитория, ценность, позиционирование и структура проекта.</p><div class="small-rule"></div></article>
 <article class="result"><div class="n">02 / Эстетика</div><h3>Брендборд</h3><p>Образ, атмосфера, цветовая палитра, типографика и визуальное направление проекта.</p><div class="small-rule"></div></article>
