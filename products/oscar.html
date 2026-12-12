@@ -114,6 +114,15 @@ header .nav{width:100%;flex-wrap:wrap;justify-content:space-between;gap:4px 10px
 header .nav a.vv-home-link{font-size:12px;padding-inline:0}
 }
 </style>
+<style>
+/* Compact seller identification and legal navigation */
+footer .vv-legal{box-sizing:border-box;flex:0 0 100%;width:100%;min-width:0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px 24px;padding:16px 0 18px;border-top:1px solid currentColor;border-top-color:rgba(150,133,126,.36);font:400 12px/1.6 "Segoe UI",Arial,sans-serif;letter-spacing:normal}
+footer .vv-legal-id{display:flex;flex-direction:column;gap:2px;min-width:0;overflow-wrap:anywhere}
+footer .vv-legal-links{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+footer .vv-legal a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+footer .vv-legal a:focus-visible{outline:2px solid #d87967;outline-offset:3px}
+@media(max-width:600px){footer .vv-legal{flex-direction:column;gap:12px}}
+</style>
 </head>
 <body>
 <div class="hero-area" id="top">
@@ -198,7 +207,7 @@ header .nav a.vv-home-link{font-size:12px;padding-inline:0}
  <div class="faq-last" id="contact"><p>Что вы хотите создать вместе с Оскаром?</p><a class="button" href="https://t.me/vedi_irina" target="_blank" rel="noopener noreferrer">Приобрести Оскара</a></div>
  </div>
 </section>
-<footer class="footer"><strong>Веди Вайб / Оскар</strong><small>Оскар 0.2 · <a href="../privacy.html">Политика персональных данных</a></small><a href="../products.html">Все продукты</a><a href="https://t.me/vedi_irina" target="_blank" rel="noopener noreferrer">Связаться</a></footer>
+<footer class="footer"><strong>Веди Вайб / Оскар</strong><small>Оскар 0.2 · <a href="../privacy.html">Политика персональных данных</a></small><a href="../products.html">Все продукты</a><a href="https://t.me/vedi_irina" target="_blank" rel="noopener noreferrer">Связаться</a><div class="vv-legal"><div class="vv-legal-id"><span>Вединеева Ирина Михайловна</span><span>ИНН 121512758250</span></div><div class="vv-legal-links"><a href="../contacts.html">Контакты</a></div></div></footer>
 
 </body>
 </html>
